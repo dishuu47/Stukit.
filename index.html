@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="lavender" data-background="wash">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7fc">
+  <meta name="description" content="A personal study planner with subject checklists, a focus timer, and progress tracking.">
+  <title>Stukit · Study Planner</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/lucide.js"></script>
+  <script defer src="membership.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skip" hidden>Skip to content</a>
+  <section id="membership-entry" class="membership-entry" aria-label="Stukit membership">
+    <p role="status">Opening Stukit…</p>
+  </section>
+  <div id="app" hidden>
+    <button class="mobile-overlay" data-action="close-menu" type="button" aria-label="Close navigation"></button>
+    <aside id="sidebar" class="sidebar" aria-label="Workspace navigation"></aside>
+    <div class="workspace">
+      <header id="topbar" class="topbar"></header>
+      <main id="main-content" class="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <dialog id="membership-dialog" aria-labelledby="membership-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
